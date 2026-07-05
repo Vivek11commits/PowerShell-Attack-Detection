@@ -1,0 +1,4 @@
+index=powershell
+| search command_line="*-EncodedCommand*" OR command_line="*-enc*" OR event_type="Encoded PowerShell"
+| table time hostname username parent_process process_name command_line severity action mitre_technique
+| sort - time

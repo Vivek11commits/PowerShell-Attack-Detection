@@ -1,0 +1,4 @@
+index=powershell
+| search destination_ip!="0.0.0.0" destination_port!="0"
+| table time hostname username source_ip destination_ip destination_port command_line event_type action
+| sort - time

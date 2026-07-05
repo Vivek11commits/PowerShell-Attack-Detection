@@ -1,0 +1,33 @@
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Backup
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives
+*.zip
+*.rar
+
+# Cache
+*.cache

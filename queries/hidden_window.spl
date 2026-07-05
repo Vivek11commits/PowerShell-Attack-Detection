@@ -1,0 +1,4 @@
+index=powershell
+| search command_line="*-WindowStyle Hidden*" OR command_line="*-w hidden*" OR event_type="Hidden Window"
+| table time hostname username parent_process command_line severity action
+| sort - time

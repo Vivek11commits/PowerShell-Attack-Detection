@@ -1,0 +1,2 @@
+index=powershell
+| stats count as Total_Events count(eval(action="Blocked")) as Blocked count(eval(action="Detected")) as Detected count(eval(severity="Critical")) as Critical count(eval(severity="High")) as High

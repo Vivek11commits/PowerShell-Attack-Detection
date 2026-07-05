@@ -1,0 +1,4 @@
+index=powershell
+| search parent_process="winword.exe" OR parent_process="excel.exe" OR parent_process="outlook.exe" OR parent_process="mshta.exe" OR parent_process="rundll32.exe" OR parent_process="wmiprvse.exe"
+| table time hostname username parent_process process_name command_line event_type severity action
+| sort - time

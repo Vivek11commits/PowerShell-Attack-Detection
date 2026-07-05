@@ -1,0 +1,4 @@
+index=powershell
+| search command_line="*-nop*" OR command_line="*-NoProfile*" OR command_line="*-ExecutionPolicy Bypass*" OR command_line="*-ep bypass*"
+| table time hostname username parent_process command_line event_type severity action
+| sort - time

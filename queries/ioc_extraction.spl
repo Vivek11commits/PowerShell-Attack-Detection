@@ -1,0 +1,4 @@
+index=powershell
+| table time hostname username source_ip destination_ip destination_port command_line script_name severity action mitre_technique
+| rename source_ip as Source_IP destination_ip as Destination_IP command_line as Command_IOC script_name as Script_IOC
+| sort - time

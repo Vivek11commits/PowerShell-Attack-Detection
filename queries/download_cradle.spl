@@ -1,0 +1,4 @@
+index=powershell
+| search command_line="*DownloadString*" OR command_line="*DownloadFile*" OR command_line="*Invoke-WebRequest*" OR command_line="*iwr*" OR command_line="*curl*" OR command_line="*iex*"
+| table time hostname username parent_process command_line destination_ip destination_port severity action
+| sort - time
